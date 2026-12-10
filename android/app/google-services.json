@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "10792729694",
+    "project_id": "lunch-box-42407",
+    "storage_bucket": "lunch-box-42407.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:10792729694:android:3644270bf42993731048cf",
+        "android_client_info": {
+          "package_name": "com.lunchbox.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHP8wOEbEsq6N0_UeLDGpSOMNvO36623Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:10792729694:android:f3c4ede7428f31151048cf",
+        "android_client_info": {
+          "package_name": "com.lunchbox.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHP8wOEbEsq6N0_UeLDGpSOMNvO36623Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
